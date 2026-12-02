@@ -96,7 +96,7 @@ The script is as below:
   
   C2 = { 150 70 50 30 }
   Obj = { 100 70 0 }
-  LocalLoopIndexes
+  LocalLoopIndexes 
   
   ParseQuotedStrings 1
   C2Header = { 'Please select C2 Aperture' }
@@ -106,56 +106,42 @@ The script is as below:
   ReportApertureSize C2 C2Size
   Loop $#C2 ind
      if $C2Size == $C2[$ind]
-        cvar = $ind
-     endif
-  EndLoop
+        cvar = $ind 
+     endif 
+  EndLoop 
   
   # since cvar is a 0-based index for radio selection
-  cvar = $cvar - 1
+  cvar = $cvar - 1 
   ManyChoiceBox 1 C2Header C2 cvar
-  #echo cvar = $cvar
-  #echo repVal1 = $repVal1
   if $repVal1 != -1
-   #  echo repVal1 = $repVal1
-   #  echo cvar = $cvar
      cvar = $cvar + 1
      CApt = $C2[$cvar]
-    # echo target CApt = $C2[$cvar]
   else
-     if $repVal1 == -1
-  #      echo echo repVal1 = $repVal1
+     if $repVal1 == -1 
         echo No nothing for C2
         CApt = $C2Size
-     endif
+     endif 
   Endif
-  echo -------------------
   
   ## OBJ
   ReportApertureSize Obj ObjSize
   Loop $#Obj ind
      if $ObjSize == $Obj[$ind]
         ovar = $ind - 1
-     endif
-  EndLoop
+     endif 
+  EndLoop 
   
   ManyChoiceBox 1 ObjHeader Obj ovar
   if $repVal1 != -1
-     ovar = $ovar + 1
-     OApt = $Obj[$ovar]
-   #  echo OApt = $Obj[$ovar]
+     ovar = $ovar + 1 
+     OApt = $Obj[$ovar] 
   else
      if $repVal1 == -1
-  #      echo Do nothing for OBJ
         OApt = $ObjSize
-     endif
+     endif 
   Endif
   
-  #echo CApt = $CApt
-  #echo OApt = $OApt
   SetApertureSize C2 $CApt
   SetApertureSize O $OApt
   
   ImposeToolbarScriptName 0 1 $CApt     $OApt
-
-
-
