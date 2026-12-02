@@ -29,9 +29,9 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 **Fig.1 Dynamic Script ToolBars with Colored and Name Change**
 
 .. image:: ../images/DynamicColorToolbars.png
-   :height: 505 px
-   :width: 235 px
-   :scale: 20%
+   :height: 235 px
+   :width: 505 px
+   :scale: 50%
    :alt: colored Toolbar
    :align: left
 
