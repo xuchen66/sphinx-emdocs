@@ -31,7 +31,7 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 .. image:: ../images/DynamicColorToolbars.png
 ..   :height: 361 px
 ..   :width: 833 px
-   :scale: 5 %
+   :width: 20 %
    :alt: colored Toolbar
    :align: left
 
@@ -82,7 +82,7 @@ Below the dialogs from command "ManyChoiceBoxes".
 .. image:: ../images/select-C2-Obj-apertures.png
 ..   :height: 361 px
 ..   :width: 833 px
-   :scale: 10 %
+   :width: 10 %
    :alt: ManyChoiceBoxes
    :align: center
 
