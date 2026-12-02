@@ -6,7 +6,7 @@ SerialEM Note: Dynamic Script ToolBars
 :Author: Chen Xu
 :Contact: <chen.xu@umassmed.edu>
 :Date_Created: Dec. 1, 2026
-:Last_Updated: Dec. 1, 2026
+:Last_Updated: Dec. 2, 2026
 
 .. glossary::
 
@@ -29,12 +29,11 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 **Fig.1 Dynamic Script ToolBars with Colored and Name Change**
 
 .. image:: ../images/DynamicColorToolbars.png
-   :height: 470 px
    :width: 1010 px
-   :scale: 25%
+   :height: 470 px
+   :scale: 30%
    :alt: colored Toolbar
    :align: center
-
 |
 The 2nd one is a single script to open or close the Gun and Column Valves. Here, I trid 
 to mimic the button on SerialEM "Microscope" Control Panel. The script is as below.
@@ -81,12 +80,11 @@ Below the dialogs from command "ManyChoiceBoxes".
 **Fig.2 ManyChoiceBoxes dialogs for Aperture selection**
 
 .. image:: ../images/select-C2-Obj-apertures.png
-   :height: 351 px
    :width: 1324 px
-   :scale: 50%
+   :height: 351 px  
+   :scale: 30%
    :alt: ManyChoiceBoxes
    :align: center
-
 |
 The script is as below:
 
