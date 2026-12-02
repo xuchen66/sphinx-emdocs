@@ -25,9 +25,9 @@ Below is a colored ToolBar.
 **Fig.1 A Script ToolBar with Colored Filled Background**
 
 .. image:: ../images/color-toolbar.png
-..   :height: 361 px
-..   :width: 833 px
-   :scale: 10 %
+   :width: 246 px
+   :height: 922 px
+   :scale: 25 %
    :alt: colored Toolbar
    :align: center
 
