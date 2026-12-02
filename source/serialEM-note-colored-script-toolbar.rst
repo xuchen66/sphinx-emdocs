@@ -6,7 +6,7 @@ SerialEM Note: Colored Script ToolBar
 :Author: Chen Xu
 :Contact: <chen.xu@umassmed.edu>
 :Date_Created: Nov. 6, 2026
-:Last_Updated: Nov. 6, 2026
+:Last_Updated: Dec. 2, 2026
 
 .. glossary::
 
@@ -27,10 +27,11 @@ Below is a colored ToolBar.
 .. image:: ../images/color-toolbar.png
    :width: 246 px
    :height: 922 px
-   :scale: 25 %
+   :scale: 50 %
    :alt: colored Toolbar
    :align: center
 
+|
 As you can see, I arranged a few scripts within the same category the same
 background color. The color was controlled by a script command, as below.
 One example is to launch a dialog quickly via script, i.e., bypassing menu
