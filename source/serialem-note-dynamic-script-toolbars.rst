@@ -35,7 +35,7 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
    :alt: colored Toolbar
    :align: center
 
-
+|
 The 2nd one is a single script to open or close the Gun and Column Valves. Here, I trid 
 to mimic the button on SerialEM "Microscope" Control Panel. The script is as below.
 
@@ -87,6 +87,7 @@ Below the dialogs from command "ManyChoiceBoxes".
    :alt: ManyChoiceBoxes
    :align: center
 
+|
 The script is as below:
 
 .. code-block:: ruby
