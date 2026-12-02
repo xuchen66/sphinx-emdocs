@@ -29,8 +29,8 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 **Fig.1 Dynamic Script ToolBars with Colored and Name Change**
 
 .. image:: ../images/DynamicColorToolbars.png
-   :height: 235 px
-   :width: 505 px
+..   :height: 235 px
+..   :width: 505 px
    :scale: 50%
    :alt: colored Toolbar
    :align: center
@@ -80,8 +80,8 @@ Below the dialogs from command "ManyChoiceBoxes".
 **Fig.2 ManyChoiceBoxes dialogs for Aperture selection**
 
 .. image:: ../images/select-C2-Obj-apertures.png
-   :height: 351 px
-   :width: 1324 px
+..   :height: 351 px
+..   :width: 1324 px
    :scale: 25%
    :alt: ManyChoiceBoxes
    :align: center
