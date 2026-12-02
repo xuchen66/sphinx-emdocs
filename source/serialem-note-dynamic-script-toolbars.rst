@@ -31,9 +31,9 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 .. image:: ../images/DynamicColorToolbars.png
 ..   :height: 361 px
 ..   :width: 833 px
-   :scale: 10 %
+   :scale: 5 %
    :alt: colored Toolbar
-   :align: center
+   :align: left
 
 The 2nd one is a single script to open or close the Gun and Column Valves. Here, I trid 
 to mimic the button on SerialEM "Microscope" Control Panel. The script is as below.
@@ -83,7 +83,7 @@ Below the dialogs from command "ManyChoiceBoxes".
 ..   :height: 361 px
 ..   :width: 833 px
    :scale: 10 %
-   :alt: colored Toolbar
+   :alt: ManyChoiceBoxes
    :align: center
 
 The script is as below:
