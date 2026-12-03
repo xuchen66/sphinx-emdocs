@@ -30,7 +30,7 @@ Below is Toolbar with changed colors and names. Play attention to 2nd and 3rd bu
 
 .. image:: ../images/DynamicColorToolbars.png
    :width: 1010 px
-   :height: 470 px
+   :height: 570 px
    :scale: 30%
    :alt: colored Toolbar
    :align: center
