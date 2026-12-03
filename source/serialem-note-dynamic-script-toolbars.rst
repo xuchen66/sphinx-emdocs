@@ -82,7 +82,7 @@ Below the dialogs from command "ManyChoiceBoxes".
 .. image:: ../images/select-C2-Obj-apertures.png
    :width: 1324 px
    :height: 351 px  
-   :scale: 30%
+   :scale: 40%
    :alt: ManyChoiceBoxes
    :align: center
 |
